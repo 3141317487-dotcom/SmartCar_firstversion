@@ -1,0 +1,20 @@
+# IAR build outputs and local state
+**/Debug*/
+**/Release*/
+**/settings/
+*.o
+*.obj
+*.elf
+*.out
+*.hex
+*.sim
+*.map
+*.pbi
+*.pbd
+*.pbw
+*.pdb
+*.xcl
+*.dep
+*.d
+*.log
+.vscode/
