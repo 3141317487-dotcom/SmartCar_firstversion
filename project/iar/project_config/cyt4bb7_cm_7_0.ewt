@@ -1429,6 +1429,9 @@
     <group>
         <name>code</name>
         <file>
+            <name>$PROJ_DIR$\..\..\code\camera_param.h</name>
+        </file>
+        <file>
             <name>$PROJ_DIR$\..\..\code\imgproc.c</name>
         </file>
         <file>
